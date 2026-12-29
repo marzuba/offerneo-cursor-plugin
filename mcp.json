@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "offerneo": {
+      "url": "https://app.offerneo.com/api/mcp"
+    }
+  }
+}
